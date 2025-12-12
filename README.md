@@ -19,10 +19,24 @@ Includes a menu, move input (like `qe5`), turn handling, basic check/checkmate/s
 
 Saved games are stored in:
 
-```text
 games/
   my_game.json
 
-eof
+
+## Ubuntu: Build & Run (CMake)
+
+### Install dependencies
+```bash
+sudo apt update
+sudo apt install -y build-essential cmake
+sudo apt install -y qtcreator
+
+## Build
+
+cd chess_game_console
+mkdir -p build
+cd build
+cmake ..
+make
 
 
