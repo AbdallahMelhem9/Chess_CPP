@@ -1,0 +1,25 @@
+# Build folders
+build/
+build-*/
+cmake-build-*/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+compile_commands.json
+
+# Qt Creator user files
+*.user
+*.user.*
+*.autosave
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Binaries
+*.exe
+*.out
