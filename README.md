@@ -30,13 +30,75 @@ games/
 sudo apt update
 sudo apt install -y build-essential cmake
 sudo apt install -y qtcreator
+```
 
 ## Build
-
+```bash
 cd chess_game_console
 mkdir -p build
 cd build
 cmake ..
-make
+```
+
+## Windows: Visual Studio Community
+Install Visual Studio Community
+
+Select workload: Desktop development with C++
+
+Visual Studio → Open a local folder → select the repo folder (contains CMakeLists.txt)
+
+Build and Run
+
+## How to Play
+
+### Menu:
+
+### Start new game (choose White/Black)
+#### Quit
+
+Quit current game:
+
+type q
+
+#### Move input format (case-insensitive):
+
+<piece><square>
+
+#### Examples:
+
+pe4 pawn to e4
+
+nf3 knight to f3
+
+qe5 queen to e5
+
+kd2 king to d2
+
+#### Piece letters:
+
+p Pawn
+
+n Knight
+
+b Bishop
+
+r Rook
+
+q Queen
+
+k King
+
+### Replay saved game
+
+
+After a game ends, you can save it:
+
+it creates games/<name>.json
+
+### Replay:
+
+choose “Replay saved game” in the menu
+
+select a saved game from the list
 
 
